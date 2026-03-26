@@ -36,6 +36,7 @@
 
 # editor artefacts
 .vscode/*
+.idea/*
 *.swp
 .#*
 \#*#
